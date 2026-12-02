@@ -1,0 +1,4 @@
+# real positions stay on this machine
+portfolio.yaml
+__pycache__/
+.venv/

@@ -1,0 +1,32 @@
+# Copy to portfolio.yaml and enter your own positions.
+#
+# currency       listing currency of the ticker (default: EUR for .PA/.AS/.DE..., else USD)
+# cost_currency  currency of cost_basis (default: same as currency)
+# entry_fees / entry_taxes are in EUR
+
+history_days: 365
+risk_free_rate_annual: 0.02
+
+positions:
+  - name: TotalEnergies
+    ticker: TTE.PA
+    quantity: 10
+    cost_basis: 58.0
+    entry_fees: 1.0
+    asset_class: Equity
+  - name: Amundi S&P 500 ETF
+    ticker: 500.PA
+    quantity: 5
+    cost_basis: 110.0
+    entry_fees: 1.0
+    asset_class: ETF
+  - name: Microsoft
+    ticker: MSFT
+    quantity: 2
+    cost_basis: 420.0
+    asset_class: Equity
+  - name: Bitcoin
+    ticker: BTC-USD
+    quantity: 0.002
+    cost_basis: 60000
+    asset_class: Crypto
